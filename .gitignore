@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+*.trace.db
+prediction_result.csv
+venv/
